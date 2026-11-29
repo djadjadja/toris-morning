@@ -17885,9 +17885,67 @@
    },
    "youtubeViews": 5614725,
    "youtubeSubs": 10600
+  },
+  {
+   "date": "2026-11-30",
+   "spotifyListeners": 303691,
+   "spotifyFollowers": 5945,
+   "cities": [
+    {
+     "city": "Singapore",
+     "country": "SG",
+     "n": 5636
+    },
+    {
+     "city": "Sydney",
+     "country": "AU",
+     "n": 3484
+    },
+    {
+     "city": "S\u00e3o Paulo",
+     "country": "BR",
+     "n": 2949
+    },
+    {
+     "city": "Quezon City",
+     "country": "PH",
+     "n": 2883
+    },
+    {
+     "city": "Melbourne",
+     "country": "AU",
+     "n": 2605
+    }
+   ],
+   "tracks": {
+    "2cFTkx42FZd2ZrdmeEMesH": 21895736,
+    "6VMu6afp2ren85DwON6xxt": 7572535,
+    "6uV4dBjHZGzDzsGpBYMESI": 16657256,
+    "4koKk08EQRI31mYmT3pFLa": 17683783,
+    "1HFdhcKsoUsschtrRgZQg0": 4699296,
+    "1zV7wp9YIk93iPBt5H8p9q": 11367048,
+    "2uDHWI4FtmH75wXb3az2gV": 10348275,
+    "6D4iyiFyofBN9tm2QIbdFs": 14534325,
+    "1I7TOu1yoEKQDvUMvlRVxm": 14865542,
+    "7rUX6wmXFcRJDRu5nLCxrV": 5480659
+   },
+   "latest": {
+    "name": "The Sleep Project (10th Anniversary Edition)",
+    "date": "2026-11-27",
+    "type": "Album"
+   },
+   "counts": {
+    "albums": 43,
+    "singles": 41,
+    "discoveredOn": 100,
+    "featuredIn": 2,
+    "relatedArtists": 40
+   },
+   "youtubeViews": 5624504,
+   "youtubeSubs": 10600
   }
  ],
- "updated": "2026-11-29T21:58+08:00",
+ "updated": "2026-11-30T06:59+08:00",
  "releases": {
   "58jbB5biKaLhxTlIIFgkNp": {
    "name": "Modern Hymns: He Reigns",
