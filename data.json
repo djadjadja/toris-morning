@@ -18062,7 +18062,7 @@
   },
   {
    "date": "2026-12-03",
-   "spotifyListeners": 301861,
+   "spotifyListeners": 300235,
    "spotifyFollowers": 5949,
    "cities": [
     {
@@ -18073,35 +18073,35 @@
     {
      "city": "Sydney",
      "country": "AU",
-     "n": 3452
+     "n": 3427
     },
     {
      "city": "S\u00e3o Paulo",
      "country": "BR",
-     "n": 2977
+     "n": 2991
     },
     {
      "city": "Quezon City",
      "country": "PH",
-     "n": 2877
+     "n": 2867
     },
     {
      "city": "Melbourne",
      "country": "AU",
-     "n": 2577
+     "n": 2567
     }
    ],
    "tracks": {
-    "2cFTkx42FZd2ZrdmeEMesH": 21910684,
-    "6VMu6afp2ren85DwON6xxt": 7584251,
-    "6uV4dBjHZGzDzsGpBYMESI": 16666678,
-    "4koKk08EQRI31mYmT3pFLa": 17690582,
-    "1HFdhcKsoUsschtrRgZQg0": 4706489,
-    "1zV7wp9YIk93iPBt5H8p9q": 11373891,
-    "2uDHWI4FtmH75wXb3az2gV": 10354165,
-    "6D4iyiFyofBN9tm2QIbdFs": 14539265,
-    "1I7TOu1yoEKQDvUMvlRVxm": 14870279,
-    "7rUX6wmXFcRJDRu5nLCxrV": 5485630
+    "2cFTkx42FZd2ZrdmeEMesH": 21918670,
+    "6VMu6afp2ren85DwON6xxt": 7590414,
+    "6uV4dBjHZGzDzsGpBYMESI": 16671411,
+    "4koKk08EQRI31mYmT3pFLa": 17694064,
+    "1HFdhcKsoUsschtrRgZQg0": 4710204,
+    "1zV7wp9YIk93iPBt5H8p9q": 11377328,
+    "2uDHWI4FtmH75wXb3az2gV": 10356311,
+    "6D4iyiFyofBN9tm2QIbdFs": 14541806,
+    "1I7TOu1yoEKQDvUMvlRVxm": 14872645,
+    "7rUX6wmXFcRJDRu5nLCxrV": 5486098
    },
    "latest": {
     "name": "A Black and White Christmas",
@@ -18115,11 +18115,11 @@
     "featuredIn": 2,
     "relatedArtists": 40
    },
-   "youtubeViews": 5649399,
-   "youtubeSubs": 10600
+   "youtubeViews": 5669187,
+   "youtubeSubs": 10700
   }
  ],
- "updated": "2026-12-03T01:59+08:00",
+ "updated": "2026-12-03T21:07+08:00",
  "releases": {
   "58jbB5biKaLhxTlIIFgkNp": {
    "name": "Modern Hymns: He Reigns",
