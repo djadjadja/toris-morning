@@ -18178,46 +18178,46 @@
   },
   {
    "date": "2026-12-05",
-   "spotifyListeners": 298107,
+   "spotifyListeners": 295534,
    "spotifyFollowers": 5952,
    "cities": [
     {
      "city": "Singapore",
      "country": "SG",
-     "n": 5528
+     "n": 5498
     },
     {
      "city": "Sydney",
      "country": "AU",
-     "n": 3409
+     "n": 3395
     },
     {
      "city": "S\u00e3o Paulo",
      "country": "BR",
-     "n": 2957
+     "n": 2953
     },
     {
      "city": "Quezon City",
      "country": "PH",
-     "n": 2864
+     "n": 2847
     },
     {
      "city": "Melbourne",
      "country": "AU",
-     "n": 2543
+     "n": 2533
     }
    ],
    "tracks": {
-    "2cFTkx42FZd2ZrdmeEMesH": 21926559,
-    "6VMu6afp2ren85DwON6xxt": 7596722,
-    "6uV4dBjHZGzDzsGpBYMESI": 16676377,
-    "4koKk08EQRI31mYmT3pFLa": 17697917,
-    "1HFdhcKsoUsschtrRgZQg0": 4713852,
-    "1zV7wp9YIk93iPBt5H8p9q": 11381151,
-    "2uDHWI4FtmH75wXb3az2gV": 10358283,
-    "6D4iyiFyofBN9tm2QIbdFs": 14544650,
-    "1I7TOu1yoEKQDvUMvlRVxm": 14875316,
-    "7rUX6wmXFcRJDRu5nLCxrV": 5488622
+    "2cFTkx42FZd2ZrdmeEMesH": 21934802,
+    "6VMu6afp2ren85DwON6xxt": 7602930,
+    "6uV4dBjHZGzDzsGpBYMESI": 16681345,
+    "4koKk08EQRI31mYmT3pFLa": 17701688,
+    "1HFdhcKsoUsschtrRgZQg0": 4717510,
+    "1zV7wp9YIk93iPBt5H8p9q": 11384914,
+    "2uDHWI4FtmH75wXb3az2gV": 10360303,
+    "6D4iyiFyofBN9tm2QIbdFs": 14547491,
+    "1I7TOu1yoEKQDvUMvlRVxm": 14878061,
+    "7rUX6wmXFcRJDRu5nLCxrV": 5491254
    },
    "latest": {
     "name": "River (Piano Version - Instrumental)",
@@ -18235,7 +18235,7 @@
    "youtubeSubs": 10700
   }
  ],
- "updated": "2026-12-05T03:37+08:00",
+ "updated": "2026-12-05T12:03+08:00",
  "releases": {
   "58jbB5biKaLhxTlIIFgkNp": {
    "name": "Modern Hymns: He Reigns",
