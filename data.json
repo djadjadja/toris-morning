@@ -18465,9 +18465,67 @@
    },
    "youtubeViews": 5720048,
    "youtubeSubs": 10700
+  },
+  {
+   "date": "2026-12-10",
+   "spotifyListeners": 289629,
+   "spotifyFollowers": 5963,
+   "cities": [
+    {
+     "city": "Singapore",
+     "country": "SG",
+     "n": 5411
+    },
+    {
+     "city": "Sydney",
+     "country": "AU",
+     "n": 3335
+    },
+    {
+     "city": "S\u00e3o Paulo",
+     "country": "BR",
+     "n": 2946
+    },
+    {
+     "city": "Quezon City",
+     "country": "PH",
+     "n": 2746
+    },
+    {
+     "city": "Melbourne",
+     "country": "AU",
+     "n": 2481
+    }
+   ],
+   "tracks": {
+    "2cFTkx42FZd2ZrdmeEMesH": 21963861,
+    "6VMu6afp2ren85DwON6xxt": 7625253,
+    "6uV4dBjHZGzDzsGpBYMESI": 16698760,
+    "4koKk08EQRI31mYmT3pFLa": 17717137,
+    "1HFdhcKsoUsschtrRgZQg0": 4730896,
+    "1zV7wp9YIk93iPBt5H8p9q": 11397519,
+    "2uDHWI4FtmH75wXb3az2gV": 10370431,
+    "6D4iyiFyofBN9tm2QIbdFs": 14557140,
+    "1I7TOu1yoEKQDvUMvlRVxm": 14886727,
+    "7rUX6wmXFcRJDRu5nLCxrV": 5500145
+   },
+   "latest": {
+    "name": "River (Piano Version - Instrumental)",
+    "date": "2026-12-04",
+    "type": "Single"
+   },
+   "counts": {
+    "albums": 44,
+    "singles": 42,
+    "discoveredOn": 100,
+    "featuredIn": 2,
+    "relatedArtists": 40
+   },
+   "youtubeViews": 5720048,
+   "youtubeSubs": 10700
   }
  ],
- "updated": "2026-12-09T15:27+08:00",
+ "updated": "2026-12-10T02:42+08:00",
  "releases": {
   "58jbB5biKaLhxTlIIFgkNp": {
    "name": "Modern Hymns: He Reigns",
