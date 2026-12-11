@@ -18527,7 +18527,7 @@
   {
    "date": "2026-12-11",
    "spotifyListeners": 289516,
-   "spotifyFollowers": 5966,
+   "spotifyFollowers": 5970,
    "cities": [
     {
      "city": "Singapore",
@@ -18568,13 +18568,13 @@
     "7rUX6wmXFcRJDRu5nLCxrV": 5505263
    },
    "latest": {
-    "name": "River (Piano Version - Instrumental)",
-    "date": "2026-12-04",
+    "name": "Yellow (Piano Version - Instrumental)",
+    "date": "2026-12-11",
     "type": "Single"
    },
    "counts": {
     "albums": 44,
-    "singles": 42,
+    "singles": 43,
     "discoveredOn": 100,
     "featuredIn": 2,
     "relatedArtists": 40
@@ -18583,7 +18583,7 @@
    "youtubeSubs": 10700
   }
  ],
- "updated": "2026-12-11T04:37+08:00",
+ "updated": "2026-12-11T19:54+08:00",
  "releases": {
   "58jbB5biKaLhxTlIIFgkNp": {
    "name": "Modern Hymns: He Reigns",
@@ -18882,6 +18882,12 @@
   "0k9kG1CNSbJ1VhPX6YooC6": {
    "name": "River (Piano Version - Instrumental)",
    "date": "2026-12-04",
+   "type": "Single",
+   "tracks": 1
+  },
+  "46wpO95Fsqvmy3MZlKRFqS": {
+   "name": "Yellow (Piano Version - Instrumental)",
+   "date": "2026-12-11",
    "type": "Single",
    "tracks": 1
   }
