@@ -18700,46 +18700,46 @@
   },
   {
    "date": "2026-12-14",
-   "spotifyListeners": 285044,
-   "spotifyFollowers": 5972,
+   "spotifyListeners": 282705,
+   "spotifyFollowers": 5976,
    "cities": [
     {
      "city": "Singapore",
      "country": "SG",
-     "n": 5324
+     "n": 5256
     },
     {
      "city": "Sydney",
      "country": "AU",
-     "n": 3307
+     "n": 3273
     },
     {
      "city": "S\u00e3o Paulo",
      "country": "BR",
-     "n": 2951
+     "n": 2944
     },
     {
      "city": "Quezon City",
      "country": "PH",
-     "n": 2700
+     "n": 2664
     },
     {
      "city": "Melbourne",
      "country": "AU",
-     "n": 2445
+     "n": 2420
     }
    ],
    "tracks": {
-    "2cFTkx42FZd2ZrdmeEMesH": 21995586,
-    "6VMu6afp2ren85DwON6xxt": 7649583,
-    "6uV4dBjHZGzDzsGpBYMESI": 16717248,
-    "4koKk08EQRI31mYmT3pFLa": 17731393,
-    "1HFdhcKsoUsschtrRgZQg0": 4745877,
-    "1zV7wp9YIk93iPBt5H8p9q": 11411017,
-    "2uDHWI4FtmH75wXb3az2gV": 10381867,
-    "6D4iyiFyofBN9tm2QIbdFs": 14567187,
-    "1I7TOu1yoEKQDvUMvlRVxm": 14896863,
-    "7rUX6wmXFcRJDRu5nLCxrV": 5509942
+    "2cFTkx42FZd2ZrdmeEMesH": 22001762,
+    "6VMu6afp2ren85DwON6xxt": 7654478,
+    "6uV4dBjHZGzDzsGpBYMESI": 16721147,
+    "4koKk08EQRI31mYmT3pFLa": 17734424,
+    "1HFdhcKsoUsschtrRgZQg0": 4748757,
+    "1zV7wp9YIk93iPBt5H8p9q": 11414011,
+    "2uDHWI4FtmH75wXb3az2gV": 10384203,
+    "6D4iyiFyofBN9tm2QIbdFs": 14569418,
+    "1I7TOu1yoEKQDvUMvlRVxm": 14899229,
+    "7rUX6wmXFcRJDRu5nLCxrV": 5513014
    },
    "latest": {
     "name": "Yellow (Piano Version - Instrumental)",
@@ -18757,7 +18757,7 @@
    "youtubeSubs": 10800
   }
  ],
- "updated": "2026-12-14T03:44+08:00",
+ "updated": "2026-12-14T18:28+08:00",
  "releases": {
   "58jbB5biKaLhxTlIIFgkNp": {
    "name": "Modern Hymns: He Reigns",
