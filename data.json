@@ -18929,9 +18929,67 @@
    },
    "youtubeViews": 5787588,
    "youtubeSubs": 10800
+  },
+  {
+   "date": "2026-12-18",
+   "spotifyListeners": 273753,
+   "spotifyFollowers": 5987,
+   "cities": [
+    {
+     "city": "Singapore",
+     "country": "SG",
+     "n": 5168
+    },
+    {
+     "city": "Sydney",
+     "country": "AU",
+     "n": 3181
+    },
+    {
+     "city": "S\u00e3o Paulo",
+     "country": "BR",
+     "n": 2856
+    },
+    {
+     "city": "Quezon City",
+     "country": "PH",
+     "n": 2588
+    },
+    {
+     "city": "Melbourne",
+     "country": "AU",
+     "n": 2345
+    }
+   ],
+   "tracks": {
+    "2cFTkx42FZd2ZrdmeEMesH": 22031948,
+    "6VMu6afp2ren85DwON6xxt": 7677071,
+    "6uV4dBjHZGzDzsGpBYMESI": 16738408,
+    "4koKk08EQRI31mYmT3pFLa": 17747310,
+    "1HFdhcKsoUsschtrRgZQg0": 4762535,
+    "1zV7wp9YIk93iPBt5H8p9q": 11426852,
+    "2uDHWI4FtmH75wXb3az2gV": 10394215,
+    "6D4iyiFyofBN9tm2QIbdFs": 14578772,
+    "1I7TOu1yoEKQDvUMvlRVxm": 14908446,
+    "7rUX6wmXFcRJDRu5nLCxrV": 5523214
+   },
+   "latest": {
+    "name": "Yellow (Piano Version - Instrumental)",
+    "date": "2026-12-11",
+    "type": "Single"
+   },
+   "counts": {
+    "albums": 44,
+    "singles": 43,
+    "discoveredOn": 100,
+    "featuredIn": 2,
+    "relatedArtists": 40
+   },
+   "youtubeViews": 5817024,
+   "youtubeSubs": 10800
   }
  ],
- "updated": "2026-12-17T19:28+08:00",
+ "updated": "2026-12-18T04:58+08:00",
  "releases": {
   "58jbB5biKaLhxTlIIFgkNp": {
    "name": "Modern Hymns: He Reigns",
