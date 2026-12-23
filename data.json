@@ -19222,46 +19222,46 @@
   },
   {
    "date": "2026-12-23",
-   "spotifyListeners": 268485,
+   "spotifyListeners": 266809,
    "spotifyFollowers": 6003,
    "cities": [
     {
      "city": "Singapore",
      "country": "SG",
-     "n": 5068
+     "n": 5048
     },
     {
      "city": "Sydney",
      "country": "AU",
-     "n": 3114
+     "n": 3099
     },
     {
      "city": "S\u00e3o Paulo",
      "country": "BR",
-     "n": 2843
+     "n": 2829
     },
     {
      "city": "Quezon City",
      "country": "PH",
-     "n": 2514
+     "n": 2472
     },
     {
      "city": "Melbourne",
      "country": "AU",
-     "n": 2303
+     "n": 2270
     }
    ],
    "tracks": {
-    "2cFTkx42FZd2ZrdmeEMesH": 22059108,
-    "6VMu6afp2ren85DwON6xxt": 7697480,
-    "6uV4dBjHZGzDzsGpBYMESI": 16754422,
-    "1HFdhcKsoUsschtrRgZQg0": 4775052,
-    "4koKk08EQRI31mYmT3pFLa": 17759334,
-    "1zV7wp9YIk93iPBt5H8p9q": 11438904,
-    "2uDHWI4FtmH75wXb3az2gV": 10404204,
-    "6D4iyiFyofBN9tm2QIbdFs": 14587587,
-    "1I7TOu1yoEKQDvUMvlRVxm": 14916884,
-    "7rUX6wmXFcRJDRu5nLCxrV": 5532511
+    "2cFTkx42FZd2ZrdmeEMesH": 22068406,
+    "6VMu6afp2ren85DwON6xxt": 7702657,
+    "6uV4dBjHZGzDzsGpBYMESI": 16758580,
+    "1HFdhcKsoUsschtrRgZQg0": 4778249,
+    "4koKk08EQRI31mYmT3pFLa": 17763599,
+    "1zV7wp9YIk93iPBt5H8p9q": 11442104,
+    "2uDHWI4FtmH75wXb3az2gV": 10406783,
+    "6D4iyiFyofBN9tm2QIbdFs": 14589992,
+    "1I7TOu1yoEKQDvUMvlRVxm": 14918975,
+    "7rUX6wmXFcRJDRu5nLCxrV": 5534771
    },
    "latest": {
     "name": "Hushabye Mountain (Piano Version - Instrumental)",
@@ -19279,7 +19279,7 @@
    "youtubeSubs": 10900
   }
  ],
- "updated": "2026-12-23T05:49+08:00",
+ "updated": "2026-12-23T11:04+08:00",
  "releases": {
   "58jbB5biKaLhxTlIIFgkNp": {
    "name": "Modern Hymns: He Reigns",
