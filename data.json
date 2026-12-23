@@ -19277,9 +19277,67 @@
    },
    "youtubeViews": 5854357,
    "youtubeSubs": 10900
+  },
+  {
+   "date": "2026-12-24",
+   "spotifyListeners": 264658,
+   "spotifyFollowers": 6006,
+   "cities": [
+    {
+     "city": "Singapore",
+     "country": "SG",
+     "n": 5020
+    },
+    {
+     "city": "Sydney",
+     "country": "AU",
+     "n": 3072
+    },
+    {
+     "city": "S\u00e3o Paulo",
+     "country": "BR",
+     "n": 2827
+    },
+    {
+     "city": "Quezon City",
+     "country": "PH",
+     "n": 2441
+    },
+    {
+     "city": "Melbourne",
+     "country": "AU",
+     "n": 2269
+    }
+   ],
+   "tracks": {
+    "2cFTkx42FZd2ZrdmeEMesH": 22075378,
+    "6VMu6afp2ren85DwON6xxt": 7707873,
+    "6uV4dBjHZGzDzsGpBYMESI": 16762616,
+    "1HFdhcKsoUsschtrRgZQg0": 4781559,
+    "4koKk08EQRI31mYmT3pFLa": 17766862,
+    "1zV7wp9YIk93iPBt5H8p9q": 11445169,
+    "2uDHWI4FtmH75wXb3az2gV": 10409127,
+    "6D4iyiFyofBN9tm2QIbdFs": 14592218,
+    "1I7TOu1yoEKQDvUMvlRVxm": 14921037,
+    "7rUX6wmXFcRJDRu5nLCxrV": 5537277
+   },
+   "latest": {
+    "name": "Hushabye Mountain (Piano Version - Instrumental)",
+    "date": "2026-12-18",
+    "type": "Single"
+   },
+   "counts": {
+    "albums": 44,
+    "singles": 44,
+    "discoveredOn": 100,
+    "featuredIn": 2,
+    "relatedArtists": 40
+   },
+   "youtubeViews": 5854357,
+   "youtubeSubs": 10900
   }
  ],
- "updated": "2026-12-23T20:00+08:00",
+ "updated": "2026-12-24T05:50+08:00",
  "releases": {
   "58jbB5biKaLhxTlIIFgkNp": {
    "name": "Modern Hymns: He Reigns",
