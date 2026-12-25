@@ -19380,13 +19380,13 @@
     "7rUX6wmXFcRJDRu5nLCxrV": 5539120
    },
    "latest": {
-    "name": "Hushabye Mountain (Piano Version - Instrumental)",
-    "date": "2026-12-18",
+    "name": "Dancing on My Own (Piano Version - Instrumental)",
+    "date": "2026-12-25",
     "type": "Single"
    },
    "counts": {
     "albums": 44,
-    "singles": 44,
+    "singles": 45,
     "discoveredOn": 100,
     "featuredIn": 2,
     "relatedArtists": 40
@@ -19395,7 +19395,7 @@
    "youtubeSubs": 10900
   }
  ],
- "updated": "2026-12-25T10:53+08:00",
+ "updated": "2026-12-25T19:58+08:00",
  "releases": {
   "58jbB5biKaLhxTlIIFgkNp": {
    "name": "Modern Hymns: He Reigns",
@@ -19706,6 +19706,12 @@
   "6oeI6Jcmxx8D3xkXq5hM0M": {
    "name": "Hushabye Mountain (Piano Version - Instrumental)",
    "date": "2026-12-18",
+   "type": "Single",
+   "tracks": 1
+  },
+  "6WbX5CC3QfSKbBPk9qNIue": {
+   "name": "Dancing on My Own (Piano Version - Instrumental)",
+   "date": "2026-12-25",
    "type": "Single",
    "tracks": 1
   }
