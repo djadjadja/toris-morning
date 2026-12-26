@@ -75,6 +75,10 @@
   "7rUX6wmXFcRJDRu5nLCxrV": {
    "name": "King Of Kings",
    "uri": "spotify:track:7rUX6wmXFcRJDRu5nLCxrV"
+  },
+  "3PrE8xHKxcToyrkJqnEaJn": {
+   "name": "Cornerstone",
+   "uri": "spotify:track:3PrE8xHKxcToyrkJqnEaJn"
   }
  },
  "days": [
@@ -19397,7 +19401,7 @@
   {
    "date": "2026-12-26",
    "spotifyListeners": 263762,
-   "spotifyFollowers": 6007,
+   "spotifyFollowers": 6009,
    "cities": [
     {
      "city": "Singapore",
@@ -19435,7 +19439,8 @@
     "2uDHWI4FtmH75wXb3az2gV": 10414648,
     "6D4iyiFyofBN9tm2QIbdFs": 14596504,
     "1I7TOu1yoEKQDvUMvlRVxm": 14924796,
-    "7rUX6wmXFcRJDRu5nLCxrV": 5540746
+    "7rUX6wmXFcRJDRu5nLCxrV": 5540746,
+    "3PrE8xHKxcToyrkJqnEaJn": 2202214
    },
    "latest": {
     "name": "Dancing on My Own (Piano Version - Instrumental)",
@@ -19453,7 +19458,7 @@
    "youtubeSubs": 10900
   }
  ],
- "updated": "2026-12-26T10:45+08:00",
+ "updated": "2026-12-26T19:28+08:00",
  "releases": {
   "58jbB5biKaLhxTlIIFgkNp": {
    "name": "Modern Hymns: He Reigns",
